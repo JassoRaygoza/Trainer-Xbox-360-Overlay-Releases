@@ -1,6 +1,6 @@
-# Trainer Xbox 360 Overlay — Releases
+# Trainer Overlay by Skorm
 
-Official release binaries for **Trainer Xbox 360 Overlay** (formerly *XenonPulse*, an Xbox 360 in-game overlay & native trainer plugin by Skorm).
+Official release binaries for **Trainer Overlay by Skorm** (Xbox 360 in-game overlay & native trainer plugin).
 
 <p align="center">
   <img src="./images/gears2.png" alt="Gears of War 2 Trainer Overlay" width="430" />

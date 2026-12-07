@@ -1,5 +1,7 @@
 # Assassin's Creed Rogue (`0x555308CE`)
 
+![Assassin's Creed Rogue Overlay](../images/rogue.png)
+
 Native trainer for **Assassin's Creed Rogue** on Xbox 360.
 
 ## Supported Title ID

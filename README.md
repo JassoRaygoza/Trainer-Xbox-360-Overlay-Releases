@@ -1,9 +1,21 @@
-# XenonPulse-Releases
+# Trainer Xbox 360 Overlay — Releases
 
-Official release binaries for **XenonPulse** (Xbox 360 in-game overlay & native trainer plugin by Skorm).
+Official release binaries for **Trainer Xbox 360 Overlay** (formerly *XenonPulse*, an Xbox 360 in-game overlay & native trainer plugin by Skorm).
+
+<p align="center">
+  <img src="./images/gears2.png" alt="Gears of War 2 Trainer Overlay" width="430" />
+  <img src="./images/beatles.png" alt="The Beatles: Rock Band Trainer Overlay" width="430" />
+</p>
+<p align="center">
+  <img src="./images/gh3.png" alt="Guitar Hero III Trainer Overlay" width="430" />
+  <img src="./images/rogue.png" alt="Assassin's Creed Rogue Trainer Overlay" width="430" />
+</p>
+<p align="center">
+  <img src="./images/mc2.png" alt="MagnaCarta 2 Trainer Overlay" width="600" />
+</p>
 
 ## Installation & Controls
-- Copy `XenonPulse.xex` from the [latest release](https://github.com/JassoRaygoza/XenonPulse-Releases/releases/latest) to `Usb0:\Plugins\XenonPulse.xex` or `Hdd1:\Plugins\XenonPulse.xex` and load it as a DashLaunch plugin.
+- Copy `XenonPulse.xex` from the [latest release](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/releases/latest) to `Usb0:\Plugins\XenonPulse.xex` or `Hdd1:\Plugins\XenonPulse.xex` and load it as a DashLaunch plugin.
 - **Open / Close Overlay**: `Back + D-Pad Down`
 - **Switch Language (9 languages)**: `LT` inside the overlay (`EN`, `ES`, `PT`, `FR`, `DE`, `IT`, `RU`, `JA`, `ZH`)
 - **In-Console Auto-Updater**: Press `RT` when `[UPD]` appears in the header (verified via TLS 1.2 + SHA-256 + XEX2).
@@ -12,7 +24,7 @@ Official release binaries for **XenonPulse** (Xbox 360 in-game overlay & native 
 
 ## Supported Native Trainers
 
-Each game has its own folder with full documentation:
+Each game has its own folder with full documentation and screenshots:
 
 1. **[Gears of War 2 (`4D53082D` / `4D5308C8`)](./Gears%20of%20War%202%20(4D53082D%20-%204D5308C8)/README.md)** — Normal (Base/TU6) & Japan: Infinite Ammo (All Weapons), Persistent God Mode, Weapon Damage (`NORMAL`/`DOUBLE`/`INSTANT`), 360 Hit Anywhere (No-Aim Bullets), Horde 4 COG Allies (Aggressive Seek + Seriously 2.0 `x5`), Horde EXP (`x1`..`x10`), Disable All & Restore.
 2. **[The Beatles: Rock Band (`454108B1`)](./The%20Beatles%20Rock%20Band%20(454108B1)/README.md)** — Auto-Controller & Real Guitar Support, Instrument Selector (`GUITAR`/`DRUMS`/`VOCALS`), Auto-Play P1 BOT, 3 Bandmate BOTs, Co-op Beatlemania (`1x1`/`ALL`), No Fail.
@@ -23,6 +35,6 @@ Each game has its own folder with full documentation:
 ---
 
 ## Custom Cheat Tables (`.ini`)
-XenonPulse also supports per-title `.ini` cheat tables placed in:
+Also supports per-title `.ini` cheat tables placed in:
 - `Usb0:\XenonPulse\Cheats\<TitleID>.ini`
 - `Game:\Cheats\<TitleID>.ini`

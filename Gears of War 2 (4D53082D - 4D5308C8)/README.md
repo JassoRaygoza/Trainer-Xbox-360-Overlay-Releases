@@ -1,5 +1,7 @@
 # Gears of War 2 (`0x4D53082D` / `0x4D5308C8`)
 
+![Gears of War 2 Overlay](../images/gears2.png)
+
 Native UE3 trainer for **Gears of War 2** on Xbox 360, supporting both **Normal (Base / TU6 — `4D53082D`)** and **Japan (`4D5308C8`)**.
 
 ## Supported Versions & Title IDs

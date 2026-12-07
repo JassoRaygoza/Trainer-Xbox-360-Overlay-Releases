@@ -1,5 +1,7 @@
 # MagnaCarta 2 (`0x4E4D07FA`)
 
+![MagnaCarta 2 Overlay](../images/mc2.png)
+
 Native 23-option categorized trainer for **MagnaCarta 2** on Xbox 360.
 
 ## Supported Title ID

@@ -1,5 +1,7 @@
 # The Beatles: Rock Band (`0x454108B1`)
 
+![The Beatles: Rock Band Overlay](../images/beatles.png)
+
 Native trainer for **The Beatles: Rock Band** on Xbox 360.
 
 ## Supported Title ID

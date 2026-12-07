@@ -1,5 +1,7 @@
 # Guitar Hero III: Legends of Rock (`0x415607F7`)
 
+![Guitar Hero III Overlay](../images/gh3.png)
+
 Native trainer for **Guitar Hero III: Legends of Rock** on Xbox 360.
 
 ## Supported Title ID

@@ -12,34 +12,13 @@ Official release binaries for **XenonPulse** (Xbox 360 in-game overlay & native 
 
 ## Supported Native Trainers
 
-### 1. The Beatles: Rock Band (`0x454108B1`)
-Automatically enables **Xbox 360 controllers**, **Xbox Series X controllers**, and **real Xbox 360 guitars** on launch:
-- **Instrument (P1 Controller)** (`◀ ▶` / `A`): Switch between `GUITAR`, `DRUMS`, or `VOCALS`
-- **Auto-Play My Instrument (P1 BOT)**: Toggle automatic play for P1 (off by default for manual play)
-- **Bandmate BOTs (3 Instruments)**: Join & automate the other 3 band instruments (including 3 virtual microphones)
-- **Co-op Beatlemania (D-Pad Up)** (`◀ ▶` / `A`): Switch between `1x1` (per-instrument rotation) or `ALL` (simultaneous 4-player deploy)
-- **No Fail (Co-op Quickplay)**: Native Co-op Quickplay No Fail
+Each game has its own folder with full documentation:
 
-### 2. Guitar Hero III: Legends of Rock (`0x415607F7`)
-- **Auto-Play (Solo)**
-- **Co-op Single Pad**
-- **Max Score**
-- **Star Power x8**
-- **No Fail**
-- **Fast Notes x4**
-
-### 3. Assassin's Creed Rogue (`0x555308CE`)
-- **Max Fleet Resources**
-- **Max Fleet Ship Health**
-- **Auto-Collect**
-- **No-Clip (Ghost)**
-- **Auto Optional Objectives**
-- **Infinite Ship Health (Morrigan)**
-- **Invisible Ship**
-- **Complete Abstergo Challenges**
-
-### 4. MagnaCarta 2 (`0x4E4D07FA`)
-Full 23-option categorized trainer across **Quests**, **Party**, **Inventory**, **Progress**, and **Extras** (including Quest Guide, Area Quests, Quest Cutoffs, Quest Map, Auto-Pickup, Route Catalog, Health, Damage, Restore HP, Power Kan, Chain Assist, Add Sid, Experience, Add SP, Refill Consumables, Weapons, Armor, Accessories, Kamonds, Recipes, DLC Weapons, and Progress).
+1. **[Gears of War 2 (`4D53082D` / `4D5308C8`)](./Gears%20of%20War%202%20(4D53082D%20-%204D5308C8)/README.md)** — Normal (Base/TU6) & Japan: Infinite Ammo (All Weapons), Persistent God Mode, Weapon Damage (`NORMAL`/`DOUBLE`/`INSTANT`), 360 Hit Anywhere (No-Aim Bullets), Horde 4 COG Allies (Aggressive Seek + Seriously 2.0 `x5`), Horde EXP (`x1`..`x10`), Disable All & Restore.
+2. **[The Beatles: Rock Band (`454108B1`)](./The%20Beatles%20Rock%20Band%20(454108B1)/README.md)** — Auto-Controller & Real Guitar Support, Instrument Selector (`GUITAR`/`DRUMS`/`VOCALS`), Auto-Play P1 BOT, 3 Bandmate BOTs, Co-op Beatlemania (`1x1`/`ALL`), No Fail.
+3. **[Guitar Hero III: Legends of Rock (`415607F7`)](./Guitar%20Hero%20III%20Legends%20of%20Rock%20(415607F7)/README.md)** — Auto-Play (Solo), Co-op Single Pad, Max Score, Star Power x8, No Fail, Fast Notes x4.
+4. **[Assassin's Creed Rogue (`555308CE`)](./Assassins%20Creed%20Rogue%20(555308CE)/README.md)** — Max Fleet Resources, Max Fleet Ship Health, Auto-Collect, No-Clip (Ghost), Auto Optional Objectives, Infinite Ship Health, Invisible Ship, Complete Abstergo Challenges.
+5. **[MagnaCarta 2 (`4E4D07FA`)](./MagnaCarta%202%20(4E4D07FA)/README.md)** — 23-option categorized trainer across Quests, Party, Inventory, Progress, and Extras.
 
 ---
 

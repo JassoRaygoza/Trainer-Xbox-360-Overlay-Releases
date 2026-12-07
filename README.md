@@ -3,7 +3,7 @@
 Official release binaries for **Trainer Overlay by Skorm** (Xbox 360 in-game overlay & native trainer plugin).
 
 <p align="center">
-  <img src="./images/alanwake.png" alt="Trainer Overlay by Skorm" width="520" />
+  <img src="./images/gears2.png" alt="Trainer Overlay by Skorm" width="520" />
 </p>
 
 ## Installation (Step-by-Step)

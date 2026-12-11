@@ -78,6 +78,7 @@ Choose either option:
 - [Call of Duty: World at War (`4156081C`)](./Call%20of%20Duty%20World%20at%20War%20(4156081C)/README.md)
 - [Gears of War 2 (`4D53082D` / `4D5308C8`)](./Gears%20of%20War%202%20(4D53082D%20-%204D5308C8)/README.md)
 - [Guitar Hero III: Legends of Rock (`415607F7`)](./Guitar%20Hero%20III%20Legends%20of%20Rock%20(415607F7)/README.md)
+- [Halo: Reach (`4D53085B`)](./Halo%20Reach%20(4D53085B)/README.md)
 - [MagnaCarta 2 (`4E4D07FA`)](./MagnaCarta%202%20(4E4D07FA)/README.md)
 - [The Beatles: Rock Band (`454108B1`)](./The%20Beatles%20Rock%20Band%20(454108B1)/README.md)
 

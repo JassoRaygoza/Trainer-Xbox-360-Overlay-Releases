@@ -2,6 +2,8 @@
 
 Official release binaries for **Trainer Overlay by Skorm** (`XenonPulse.xex`) — Xbox 360 in-game overlay & native PowerPC trainer plugin for **RGH / BadUpdate / BadAvatar**.
 
+[Join the XenonPulse Discord](https://discord.gg/3eUf3jpB) for release updates, bug reports, and trainer showcases.
+
 [Request a trainer](#request-a-trainer) · [Solicitar un trainer](#solicitar-un-trainer)
 
 <p align="center">
@@ -111,6 +113,8 @@ If you enjoy **Trainer Overlay by Skorm** and want to support future trainers an
 # Español — Trainer Overlay by Skorm
 
 Binarios oficiales de **Trainer Overlay by Skorm** (`XenonPulse.xex`) — overlay dentro del juego y plugin de trainers nativos en PowerPC para Xbox 360 con **RGH / BadUpdate / BadAvatar**.
+
+[Únete al Discord de XenonPulse](https://discord.gg/3eUf3jpB) para ver las novedades, reportar fallos y compartir demostraciones de trainers.
 
 ## Requisitos y Compatibilidad
 

@@ -2,6 +2,8 @@
 
 Official release binaries for **Trainer Overlay by Skorm** (`XenonPulse.xex`) — Xbox 360 in-game overlay & native PowerPC trainer plugin for **RGH / BadUpdate / BadAvatar**.
 
+[Request a trainer](#request-a-trainer) · [Solicitar un trainer](#solicitar-un-trainer)
+
 <p align="center">
   <img src="./images/gears2.png" alt="Trainer Overlay by Skorm" width="520" />
 </p>
@@ -82,6 +84,12 @@ Choose either option:
 - [MagnaCarta 2 (`4E4D07FA`)](./MagnaCarta%202%20(4E4D07FA)/README.md)
 - [The Beatles: Rock Band (`454108B1`)](./The%20Beatles%20Rock%20Band%20(454108B1)/README.md)
 
+## Request a trainer
+
+Check the supported trainers above and [search open requests](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request) for your game and version. If there is already a request, give it a 👍 or add your version details in the same thread.
+
+[Open the trainer request form](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues/new?template=trainer-request.yml). Submit one request per game and describe the options you would like, one per line. Include the Title ID, Media ID, and Title Update (TU) if you know them.
+
 ## Custom Cheat Tables (`.ini`)
 Also supports per-title `.ini` cheat tables placed in:
 - `Usb0:\XenonPulse\Cheats\<TitleID>.ini`
@@ -160,6 +168,12 @@ Elige una de estas dos opciones:
 | **Cerrar Overlay** | `B` |
 
 ---
+
+## Solicitar un trainer
+
+Consulta la [lista de trainers disponibles](#supported-native-trainers) y [busca solicitudes abiertas](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request) para tu juego y versión. Si ya hay una solicitud, puedes apoyarla con 👍 o añadir los datos de tu versión en el mismo hilo.
+
+[Abre el formulario para solicitar un trainer](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues/new?template=trainer-request.yml). Envía una solicitud por juego y describe las opciones que te gustaría tener, una por línea. Incluye el Title ID, el Media ID y el Title Update (TU) si los conoces.
 
 ## Tablas de Trucos Personalizadas (`.ini`)
 También es compatible con tablas `.ini` por juego colocadas en:

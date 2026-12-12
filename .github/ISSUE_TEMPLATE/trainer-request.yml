@@ -1,0 +1,66 @@
+name: "Trainer request / Solicitar un trainer"
+description: "Request a XenonPulse trainer / Solicita un trainer para XenonPulse"
+title: "[Trainer Request] "
+labels:
+  - trainer-request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **English**
+
+        Submit one request per Xbox 360 game. Check [supported trainers](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases#supported-native-trainers) and [open requests](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request). If someone has requested the same game and version, give the issue a 👍 or add your details there. Add the game name to the issue title.
+
+        **Español**
+
+        Abre una solicitud por juego de Xbox 360. Revisa los [trainers disponibles](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases#supported-native-trainers) y las [solicitudes abiertas](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request). Si alguien ya pidió el mismo juego y versión, apoya esa solicitud con 👍 o añade ahí tus detalles. Agrega el nombre del juego al título de tu solicitud.
+  - type: input
+    id: game
+    attributes:
+      label: "Game / Juego"
+      description: "Enter the full Xbox 360 game name. / Escribe el nombre completo del juego de Xbox 360."
+    validations:
+      required: true
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: "Request type / Tipo de solicitud"
+      options:
+        - "New trainer / Trainer nuevo"
+        - "Support for another game version / Compatibilidad con otra versión del juego"
+        - "New option for an existing trainer / Nueva opción para un trainer existente"
+    validations:
+      required: true
+  - type: textarea
+    id: requested-options
+    attributes:
+      label: "Requested options / Opciones solicitadas"
+      description: "List one option per line and describe what it should do. / Escribe una opción por línea y describe qué debería hacer."
+      placeholder: |
+        Infinite ammo / Munición infinita
+        Freeze the timer / Congelar el temporizador
+    validations:
+      required: true
+  - type: input
+    id: title-id
+    attributes:
+      label: "Title ID"
+      description: "Enter the eight hexadecimal characters if known. / Escribe los ocho caracteres hexadecimales si los conoces."
+      placeholder: "A1B2C3D4"
+  - type: input
+    id: media-id
+    attributes:
+      label: "Media ID"
+      description: "Enter the Media ID for your copy if known. / Escribe el Media ID de tu copia si lo conoces."
+      placeholder: "1234ABCD"
+  - type: input
+    id: title-update
+    attributes:
+      label: "Title Update (TU) / Actualización del juego (TU)"
+      description: "Enter the active update if known. Use TU0 if the game has no update. / Indica la actualización activa si la conoces. Usa TU0 si el juego está sin actualizar."
+      placeholder: "TU0, TU3"
+  - type: textarea
+    id: additional-details
+    attributes:
+      label: "Additional details / Detalles adicionales"
+      description: "Include the game edition, mode, or a screenshot of the game information if relevant. / Añade la edición del juego, el modo o una captura de la información del juego si es relevante."

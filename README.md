@@ -45,7 +45,7 @@ Choose either option:
   [Plugins]
   plugin1 =
   plugin2 =
-  plugin3 = Usb0:\Plugins\XenonPulse.xex
+  plugin3 = Usb:\Plugins\XenonPulse.xex
   ```
   *(Use `Hdd1:\Plugins\XenonPulse.xex` if you placed it on the internal hard drive, and do **not** overwrite existing stealth/network plugins in `plugin1` or `plugin2`).*
 
@@ -130,7 +130,7 @@ Binarios oficiales de **Trainer Overlay by Skorm** (`XenonPulse.xex`) — overla
 
 ### Paso 2: Copiar a tu Consola (USB o Disco Interno)
 Crea una carpeta `Plugins` y copia `XenonPulse.xex` en una de estas rutas:
-- **Memoria USB**: `Usb0:\Plugins\XenonPulse.xex`
+- **Memoria USB**: `Usb:\Plugins\XenonPulse.xex`
 - **Disco Interno**: `Hdd1:\Plugins\XenonPulse.xex`
 
 *(Puedes copiarlo conectando la USB a la PC o por FTP desde Aurora).*
@@ -143,7 +143,7 @@ Elige una de estas dos opciones:
   [Plugins]
   plugin1 =
   plugin2 =
-  plugin3 = Usb0:\Plugins\XenonPulse.xex
+  plugin3 = Usb:\Plugins\XenonPulse.xex
   ```
   *(Usa `Hdd1:\Plugins\XenonPulse.xex` si lo pusiste en el disco interno, y **no** sobrescribas tus plugins de stealth o red en `plugin1` o `plugin2`).*
 

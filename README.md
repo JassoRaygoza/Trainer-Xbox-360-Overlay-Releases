@@ -32,7 +32,7 @@ Official release binaries for **Trainer Overlay by Skorm** (`XenonPulse.xex`) â€
 
 ### Step 2: Copy to your Console (USB or Internal HDD)
 Create a `Plugins` folder and copy `XenonPulse.xex` into one of these paths:
-- **USB Drive**: `Usb0:\Plugins\XenonPulse.xex`
+- **USB Drive**: `Usb:\Plugins\XenonPulse.xex`
 - **Internal HDD**: `Hdd1:\Plugins\XenonPulse.xex`
 
 *(You can copy it using a USB drive on PC or via FTP in Aurora).*

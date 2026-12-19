@@ -1,26 +1,56 @@
-# Trainer Overlay by Skorm
-
-Official release binaries for **Trainer Overlay by Skorm** (`XenonPulse.xex`) — Xbox 360 in-game overlay & native PowerPC trainer plugin for **RGH / BadUpdate / BadAvatar**.
-
-[Join the XenonPulse Discord](https://discord.gg/3eUf3jpB) for release updates, bug reports, and trainer showcases.
-
-[Request a trainer](#request-a-trainer) · [Solicitar un trainer](#solicitar-un-trainer)
+# XenonPulse (`XenonPulse4611`) — Xbox 360 Trainer Overlay & Live Gears of War 3 Lobbies
 
 <p align="center">
-  <img src="./images/gears2.png" alt="Trainer Overlay by Skorm" width="520" />
+  <strong>Official release repository for <a href="https://jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases/">XenonPulse</a> (<code>XenonPulse.xex</code>) by Skorm</strong><br/>
+  Xbox 360 In-Game Trainer Overlay &amp; Native PowerPC Plugin for <strong>RGH / JTAG / BadUpdate / BadAvatar</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/releases/latest"><strong>Download Latest Release</strong></a> ·
+  <a href="https://jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases/"><strong>Official Website</strong></a> ·
+  <a href="https://discord.gg/3eUf3jpB"><strong>Join Discord</strong></a> ·
+  <a href="#currently-hosting-live-gears-of-war-3-custom-lobbies"><strong>Live GOW3 Lobbies (GT: XenonPulse4611)</strong></a> ·
+  <a href="#request-a-trainer"><strong>Request a Trainer</strong></a>
+</p>
+
+<p align="center">
+  <img src="./images/gears2.png" alt="XenonPulse Xbox 360 Trainer Overlay by Skorm (XenonPulse4611)" width="520" />
 </p>
 
 <p align="center">
   <a href="https://ko-fi.com/skormvt">
-    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" />
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support XenonPulse / Skorm on Ko-fi" />
   </a>
 </p>
+
+---
+
+## Currently Hosting Live Gears of War 3 Custom Lobbies
+
+> **Looking for `XenonPulse` or `XenonPulse4611` from an Xbox 360 Gears of War 3 match? You found the official home!**
+
+I am **currently hosting live custom Gears of War 3 multiplayer lobbies** on Xbox 360!
+Add my Xbox Live Gamertag **`XenonPulse4611`** to join anytime — retail Xbox 360, Xbox One, and Xbox Series X|S players can all join seamlessly with no mods required on your side.
+
+### What's Running in `XenonPulse4611` Lobbies:
+- **10v10 Chaos Team Deathmatch** — Expanded teams up to **10v10**, **60 Team Lives**, **1-second human respawn**, and smart bot backfill so matches stay packed.
+- **Custom Gun Game Mode** — 14-weapon progression ladder ending on the **Frag Grenade**, execution demotion (getting executed drops you one weapon), anti-kill-steal down credit, and live in-game winner announcements.
+- **Single-Weapon Custom Modes** — Rotating fun modes including Boomshot Only, Torque Bow Only, Longshot Only, Gnasher Only, and more.
+- **Live Special Events (War Supporter Medal)** — Active Gears of War 3 multiplayer events so finishing full matches counts toward your **War Supporter Onyx Medal**, XP, and ribbons.
+- **100% Fair Play & Automated Anti-Cheat** — Zero host cheats or advantages; pure skill only. Automated Host Guard instantly kicks and permanently bans cheaters using god mode, speedhack, modded weapon damage, rapid fire, spoofed gamertags, or blatant silent aim.
+- **Coming Soon:** Custom **Gears of War: Judgment** lobbies!
+
+**Want to join, report a bug, or vote on the next game mode?**
+- **Xbox Live Gamertag:** `XenonPulse4611`
+- **Discord Community:** [Join the XenonPulse Discord](https://discord.gg/3eUf3jpB)
+- **Website:** [jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases](https://jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases/)
 
 ---
 
 ## Requirements & Compatibility
 
 - **Console:** Xbox 360 with **RGH / JTAG / BadUpdate / BadAvatar** and **DashLaunch** installed.
+- *(Note: You do **not** need a modded console to join **`XenonPulse4611`**'s live Gears of War 3 lobbies — only to run the `XenonPulse.xex` overlay plugin yourself.)*
 
 ---
 
@@ -82,13 +112,23 @@ Choose either option:
 - [Call of Duty: World at War (`4156081C`)](./Call%20of%20Duty%20World%20at%20War%20(4156081C)/README.md)
 - [Gears of War (`4D5307D5`)](./Gears%20of%20War%20(4D5307D5)/README.md)
 - [Gears of War 2 (`4D53082D` / `4D5308C8`)](./Gears%20of%20War%202%20(4D53082D%20-%204D5308C8)/README.md)
+- [Gears of War 3 (`4D5308AB`) — 10v10, Gun Game, Events & Host Guard](./Gears%20of%20War%203%20(4D5308AB)/README.md)
 - [Guitar Hero III: Legends of Rock (`415607F7`)](./Guitar%20Hero%20III%20Legends%20of%20Rock%20(415607F7)/README.md)
 - [Halo: Reach (`4D53085B`)](./Halo%20Reach%20(4D53085B)/README.md)
 - [MagnaCarta 2 (`4E4D07FA`)](./MagnaCarta%202%20(4E4D07FA)/README.md)
 - [Pure (`425607D9`)](./Pure%20(425607D9)/README.md)
 - [The Beatles: Rock Band (`454108B1`)](./The%20Beatles%20Rock%20Band%20(454108B1)/README.md)
 
-## Request a trainer
+## Frequently Asked Questions (FAQ)
+
+- **Who is `XenonPulse4611` on Xbox Live?**
+  `XenonPulse4611` is the official Xbox Live Gamertag of the **XenonPulse** project creator (Skorm), currently hosting daily public & custom **Gears of War 3** lobbies (10v10 TDM, Gun Game, Special Events / War Supporter) on Xbox 360.
+- **Can I join `XenonPulse4611`'s Gears of War 3 lobbies on a regular Xbox One / Series X|S / Retail Xbox 360?**
+  Yes! Just add **`XenonPulse4611`** on Xbox Live and join session in progress, or hop into the [XenonPulse Discord](https://discord.gg/3eUf3jpB).
+- **Do matches in `XenonPulse4611` lobbies count toward War Supporter and Onyx Medals?**
+  Yes — make sure to stay until the match ends so Xbox Live saves your XP, ribbons, weapon kills, and **War Supporter** event progress.
+
+## Request a Trainer
 
 Check the supported trainers above and [search open requests](https://github.com/JassoRaygoza/Trainer-Xbox-360-Overlay-Releases/issues?q=is%3Aissue+is%3Aopen+label%3Atrainer-request) for your game and version. If there is already a request, give it a 👍 or add your version details in the same thread.
 
@@ -102,21 +142,22 @@ Also supports per-title `.ini` cheat tables placed in:
 ---
 
 ## Support the Project
-If you enjoy **Trainer Overlay by Skorm** and want to support future trainers and updates, you can buy me a coffee on Ko-fi:
+If you enjoy **XenonPulse (Trainer Overlay by Skorm)** or have fun in **`XenonPulse4611`**'s Gears of War 3 lobbies and want to support future trainers and custom modes, you can buy me a coffee on Ko-fi:
 
 <p align="left">
   <a href="https://ko-fi.com/skormvt">
-    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" />
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support XenonPulse on Ko-fi" />
   </a>
 </p>
 
 ---
 
-# Español — Trainer Overlay by Skorm
+# Español — XenonPulse (`XenonPulse4611`) — Trainer Overlay para Xbox 360
 
-Binarios oficiales de **Trainer Overlay by Skorm** (`XenonPulse.xex`) — overlay dentro del juego y plugin de trainers nativos en PowerPC para Xbox 360 con **RGH / BadUpdate / BadAvatar**.
+Binarios oficiales de **XenonPulse — Trainer Overlay by Skorm** (`XenonPulse.xex`) — overlay dentro del juego y plugin de trainers nativos en PowerPC para Xbox 360 con **RGH / JTAG / BadUpdate / BadAvatar**.
 
-[Únete al Discord de XenonPulse](https://discord.gg/3eUf3jpB) para ver las novedades, reportar fallos y compartir demostraciones de trainers.
+- **Salas en vivo de Gears of War 3:** Agrega a **`XenonPulse4611`** en Xbox Live para unirte a partidas personalizadas 10v10, Gun Game, Eventos Especiales (Medalla Belicoso / War Supporter) y Anti-Cheat automático. *(Próximamente: Gears of War: Judgment).*
+- [Únete al Discord de XenonPulse](https://discord.gg/3eUf3jpB) para ver las novedades, unirte a las salas, reportar fallos y compartir demostraciones de trainers.
 
 ## Requisitos y Compatibilidad
 
@@ -189,7 +230,7 @@ También es compatible con tablas `.ini` por juego colocadas en:
 ---
 
 ## Apoya el Proyecto
-Si te gusta **Trainer Overlay by Skorm** y quieres apoyar el desarrollo de nuevos trainers y actualizaciones, puedes invitarme un café en Ko-fi:
+Si te gusta **XenonPulse (Trainer Overlay by Skorm)** y quieres apoyar el desarrollo de nuevos trainers y actualizaciones, puedes invitarme un café en Ko-fi:
 
 <p align="left">
   <a href="https://ko-fi.com/skormvt">

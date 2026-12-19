@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jassoraygoza.github.io/Trainer-Xbox-360-Overlay-Releases/sitemap.xml
